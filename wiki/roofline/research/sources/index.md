@@ -1,0 +1,1 @@
+- paper/roofline.pdf、paper/roofline.txt｜https://www2.eecs.berkeley.edu/Pubs/TechRpts/2008/Archive/EECS-2008-134.pdf｜UCB/EECS-2008-134，2008-10-17｜2026-11-29｜作者技术报告，定义主存流量、运算强度、性能上界和其他性能约束。

@@ -6,6 +6,8 @@
 
 在该项目下，对 agent 说「我想了解 X」。
 
+准备车企或机器人实习，可从[岗位、公开面经与练习题](guides/interviews/automotive-and-embodied.md)进入对应的概念页。
+
 ## 在线访问
 
 https://wendadawen.github.io/dojo/

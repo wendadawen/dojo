@@ -1,0 +1,2 @@
+- paper/act.pdf、paper/act.txt｜https://arxiv.org/abs/2304.13705v1｜arXiv:2304.13705v1｜2026-11-29｜Zhao 等描述机器人模仿学习中的动作分块与按时间步融合预测。
+- paper/latex/｜https://arxiv.org/src/2304.13705v1｜arXiv:2304.13705v1｜2026-11-29｜同版作者 LaTeX 源文。
