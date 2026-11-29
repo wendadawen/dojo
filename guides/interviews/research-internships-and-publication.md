@@ -18,6 +18,21 @@
 
 **阿里的毕业窗口影响投递顺序。** 上述三个芯片岗位的官网都限定预计毕业日为 **2027-11-01 至 2030-01-01**。例如，预计 2029 年 12 月毕业的人在窗口内，预计 2030 年 6 月毕业的人已超出上限。同公司的「智多星－EDA 大模型算法」虽然技术上很适合做 RTL 生成和综合评测的人，DAC、ICCAD、DATE、MLCAD 只列在应聘加分项。[芯片研究岗毕业时间](https://campus-talent.alibaba.com/campus/position/199908540002) · [EDA 岗原文](https://campus-talent.alibaba.com/campus/position/199910000004)
 
+## 地平线、小鹏、蔚来的自研芯片实习
+
+截至 2026-11-29，在这三家的公开招聘材料中，尚未找到同时要求实习生实现芯片架构原型、完成实验评估，并向 ISCA、MICRO、HPCA、ASPLOS 或 MLSys 中至少一个会议投稿的岗位。
+
+| 公司 | 目前能做哪些实验 | 招聘原文如何提到会议 |
+| --- | --- | --- |
+| **地平线** | 「AI驱动的算子开发实习生」在北京、南京、上海，做 BPU 算子映射、数据流优化和 GPU/BPU 适配，用自动基准测试和回归验证优化效果。可用 Attention 或 MoE 做性能分析。岗位列出的产出包括算子和技术文档。[算法工具链部实习](https://wecruit.hotjob.cn/SU64819a4f2f9d2433ba8b043a/pb/posDetail.html?postId=69ce255db436fa56dc6e6ba1&postType=intern) | 北京「NPU架构与算子优化实习生」的存档在**任职要求**中点名 ISCA、MICRO、HPCA、ASPLOS，已有相关论文者优先，在读博士高年级优先。官网已显示关闭。另一条「模型推理平台实习生」在 GPU 集群上测吞吐和首 token 延迟，MLSys 出现在兴趣要求与既往成果加分项。[NPU 岗存档](https://www.mianshima.com/job/146/69b8bb6b10919a570b70bffc) · [官网状态](https://wecruit.hotjob.cn/SU64819a4f2f9d2433ba8b043a/pb/posDetail.html?postId=69b8bb6b10919a570b70bffc&postType=intern) · [推理平台岗](https://wecruit.hotjob.cn/SU64819a4f2f9d2433ba8b043a/pb/posDetail.html?postId=6ad1c007f0cfabf2b4f60c0d&postType=intern) |
+| **小鹏** | 深圳「具身大模型量化与部署实习生」明确在**自研芯片**上部署 VLA，比较量化精度、推理性能，并在人形机器人上验证。接受在读硕博，每周至少 4 天、连续至少 4 个月，6 个月以上优先。正文未注明图灵芯片型号或微架构原型任务。[小鹏招聘](https://xiaopeng.jobs.feishu.cn/campus/position/7638968605111929098/detail) | 北京、上海的「AI编译器&模型优化实习生」曾让学生给自研 AI 芯片定制算子、做性能调优和代码生成工具。ISCA、MLSys 在**学术影响力加分项**中，指已有编译器或系统论文。该岗限 2027／2028 届，官网现已下线。[岗位存档](https://www.shushuqiuzhi.com/position/348268) · [官网状态](https://xiaopeng.jobs.feishu.cn/campus/position/7619232456092895542/detail) |
+| **蔚来** | 上海日常实习「车控AI模型部署与性能优化」A223387，在车规计算平台上测端到端时延、抖动、带宽和吞吐，输出性能报告供芯片选型使用。接受在读博士，能实习 6 个月以上为加分项。岗位未注明属于神玑 NX9031 团队。[蔚来实习招聘](https://nio.jobs.feishu.cn/intern/position/7687894483307989289/detail) | 「GPGPU芯片架构师」A25251 的职责涵盖指令集、访存、计算单元及 PPA 权衡。ISCA、MICRO、HPCA、ASPLOS 在**既往发表加分项**中。招聘类别为 2027 届正式校招，面向应届博士。[蔚来芯片研发校招](https://nio.jobs.feishu.cn/campus/position/7675586449462626623/detail) |
+
+### 哪些团队在做架构建模和原型验证
+
+- 小鹏上海的「27 届暑期 AI 编译器开发实习生」曾明确让学生参与自研芯片架构设计和硅前、硅后的大模型测试。招聘存档标注 2026-09-01 截止，未列投稿安排。另一个「芯片架构培训生」确实用 C++ 建模、收集性能数据、定位瓶颈，官网标为正式校招。[暑期实习存档](https://www.deizao.net/m/index/shixixq/jobid/167910) · [架构培训生官网](https://xiaopeng.jobs.feishu.cn/campus/position/7658239820918425883/detail)
+- 蔚来上海／合肥的「SoC性能架构与建模工程师」用周期精确模型或事务级模型分析 NPU、NoC、Cache 和 DDR 的瓶颈。深圳的「AI芯片验证工程师」做算子模型与 RTL 协同仿真、FPGA 原型验证和回归实验。两条均为全职社招，可以据此询问做性能建模或原型验证的团队是否开放 2027 年博士日常实习。[SoC 性能建模](https://nio.jobs.feishu.cn/index/position/7660093335193209097/detail) · [AI 芯片验证](https://nio.jobs.feishu.cn/index/position/7703816125872720170/detail)
+
 ## 以机器人或多模态实验为主的国内企业岗位
 
 | 实习岗位 | 论文机会与实验内容 | 申请时留意 |
