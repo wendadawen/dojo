@@ -1,0 +1,3 @@
+- blog/userguide.txt｜https://microchiptech.github.io/fpga-hls-docs/2023.1/userguide.html#loop-pipelining｜SmartHLS 2023.1｜2026-11-29｜说明迭代重叠与启动间隔。
+- blog/optimizationguide.txt｜https://microchiptech.github.io/fpga-hls-docs/2023.1/optimizationguide.html#loop-pipelining｜SmartHLS 2023.1｜2026-11-29｜说明访存端口约束、循环依赖和时钟频率的取舍。
+- blog/pipeline-report.txt｜https://microchiptech.github.io/fpga-hls-docs/2023.1/userguide.html#pipeline-result｜SmartHLS 2023.1｜2026-11-29｜给出调度报告中的一次迭代延迟、启动间隔和总周期。
